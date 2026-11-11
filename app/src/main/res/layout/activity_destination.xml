@@ -1,0 +1,169 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✈ TravelWise"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"/>
+
+        <!-- DESTINATION IMAGE -->
+        <ImageView
+            android:id="@+id/destinationImage"
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Destination image"
+            android:layout_marginTop="20dp"/>
+
+        <!-- DESTINATION NAME -->
+        <TextView
+            android:id="@+id/destinationTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Paris"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:layout_marginTop="20dp"/>
+
+        <!-- DESTINATION DESCRIPTION -->
+        <TextView
+            android:id="@+id/destinationDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discover beautiful destinations around the world."
+            android:textSize="16sp"
+            android:textColor="#718096"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- FACTS CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📍 Destination Facts"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#173B70"/>
+
+            <TextView
+                android:id="@+id/destinationFacts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Loading destination information..."
+                android:textSize="15sp"
+                android:textColor="#718096"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- SAFETY CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#DDF8E8"
+            android:padding="18dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🛡️ Travel Safety"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#267A50"/>
+
+            <TextView
+                android:id="@+id/safetyText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Loading travel safety information..."
+                android:textSize="15sp"
+                android:textColor="#267A50"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- TRAVEL TIPS CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFF1C9"
+            android:padding="18dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💡 Travel Tips"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#996500"/>
+
+            <TextView
+                android:id="@+id/travelTips"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Discover helpful travel tips."
+                android:textSize="15sp"
+                android:textColor="#996500"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- FAVORITE BUTTON -->
+        <Button
+            android:id="@+id/favoriteButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="♡ Add to Favorites"
+            android:textAllCaps="false"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1689FF"
+            android:layout_marginTop="20dp"/>
+
+        <!-- BACK BUTTON -->
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="← Back to Explore"
+            android:textAllCaps="false"
+            android:textColor="#1689FF"
+            android:backgroundTint="#DDEBFF"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

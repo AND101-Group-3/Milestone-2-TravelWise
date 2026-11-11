@@ -1,0 +1,120 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤 My Profile"
+            android:textColor="#173B70"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:paddingBottom="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#E3EEFF"
+            android:padding="28dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌍"
+                android:textSize="55sp" />
+
+            <TextView
+                android:id="@+id/profileName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Travel Explorer"
+                android:textColor="#173B70"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your personal travel dashboard"
+                android:textColor="#52739B"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YOUR TRAVEL ACTIVITY"
+            android:textColor="#173B70"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingBottom="10dp" />
+
+        <TextView
+            android:id="@+id/favoritesCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⭐ Saved Destinations: 0"
+            android:textColor="#173B70"
+            android:textSize="18sp"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SETTINGS &amp; INFORMATION"
+            android:textColor="#173B70"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingBottom="10dp" />
+
+        <Button
+            android:id="@+id/preferencesButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚙️  Travel Preferences"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#1689FF"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/aboutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ℹ️  About TravelWise"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#1689FF"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/homeButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="← Back to Home"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#173B70"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>

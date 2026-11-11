@@ -1,0 +1,37 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="12dp"
+    android:layout_marginBottom="16dp">
+
+    <ImageView
+        android:id="@+id/destinationCardImage"
+        android:layout_width="match_parent"
+        android:layout_height="170dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Destination image" />
+
+    <TextView
+        android:id="@+id/destinationCardName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Paris, France"
+        android:textColor="#173B70"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp" />
+
+    <Button
+        android:id="@+id/destinationCardButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Explore Destination"
+        android:textAllCaps="false"
+        android:backgroundTint="#1689FF"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

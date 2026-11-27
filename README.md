@@ -29,7 +29,7 @@ The following REQUIRED files are included:
   - [X] App Overview (Milestone 1)
   - [X] App Spec (Milestone 1)
   - [X] Checked off 2+ completed features
-  - [ ] 2+ Videos/GIFs of build progress
+  - [X] 2+ Videos/GIFs of build progress
 
 - [X] Our 🎥 Demo Video
   - [X] We have also added the Demo Video Link to the Group Info Form on the course portal.
@@ -41,7 +41,13 @@ The following EXTRA features are implemented:
 ## 🎥 Demo Video
 
 Here's a video that demos all of the app's implemented features:
+**Home Feature**
+https://imgur.com/a/qjiITaZ
 
+**Profile & Favorites Feature**
+https://imgur.com/a/uMesDHN
+
+**Full Demo Video Below**
 <div>
     <a href="https://www.loom.com/share/68566a65095d456aafcd013506beca08">
       <p>TravelWise: Lightweight Android Destination Planning App - Watch Video</p>

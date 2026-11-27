@@ -42,7 +42,14 @@ The following EXTRA features are implemented:
 
 Here's a video that demos all of the app's implemented features:
 
-[<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Demo' width='' alt='Video Demo' />](https://www.loom.com/share/68566a65095d456aafcd013506beca08)
+<div>
+    <a href="https://www.loom.com/share/68566a65095d456aafcd013506beca08">
+      <p>TravelWise: Lightweight Android Destination Planning App - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/68566a65095d456aafcd013506beca08">
+      <img style="max-width:300px;" src="https://www.loom.com/v1/videos/68566a65095d456aafcd013506beca08/thumbnail.gif">
+    </a>
+  </div>
 
 VIDEO created with **LOOM**
 
